@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MonPro (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "MonPro (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
